@@ -82,7 +82,7 @@
 
 <h2> 🇩🇪 Berlin Art Walk App</h2>
 <ul>
-  <li><a target="_blank" href="https://www.berlinwalk.art/">Berlin Art Walk App live on Google playstore & Apple App Store</a></li>
+  <li><a target="_blank" href="https://apps.apple.com/us/app/berlin-artwalk/id6737433421">Berlin Art Walk App live on Google playstore & Apple App Store</a></li>
 </ul>
 
 <h2> 🌿 ZenScript App</h2>
